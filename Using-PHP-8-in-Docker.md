@@ -12,10 +12,10 @@ Then the normal:
 ```
 docker-compose up
 ```
-After that, you can use Docker desktop.
+After that, you can use Docker desktop.  Note that you only need the `db` container and the `web-php8` containers running (and adminer if you need db access).
 
 ## URL to use
 
-We set it up to have 2 containers, one for PHP 7.4 and one for PHP 8.1. The URL for PHP 8.2 is:
+We set it up to have 2 containers, one for PHP 7.4 and one for PHP 8.1. The URL for PHP 8.1 is:
 
 http://localhost:8081
