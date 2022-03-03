@@ -16,6 +16,8 @@ composer scan-all
 
 That will generate 2 files, `cs-check.txt` and `stan.txt`.  In them will be the scan results of the respective tool.
 
+**Note:** Try not to be overwhelmed!  I think we can do it if we tackle the problems in "chunks".  We've already eliminated a lot of the errors found.
+
 ## End Game Goals:
 
 The end goal is to fix all existing errors from both tools.
